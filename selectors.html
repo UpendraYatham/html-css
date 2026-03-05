@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>All CSS Selectors Example</title>
+
+<style>
+
+/* ------------------------------------------------ */
+/* 1️⃣ Universal Selector */
+* {
+  font-family: Arial;
+}
+
+/* ------------------------------------------------ */
+/* 2️⃣ Element (Type) Selector */
+p {
+  color: blue;
+}
+
+/* ------------------------------------------------ */
+/* 3️⃣ ID Selector */
+#mainTitle {
+  color: red;
+  text-align: center;
+}
+
+/* ------------------------------------------------ */
+/* 4️⃣ Class Selector */
+.box {
+  background-color: lightgray;
+  padding: 10px;
+  margin: 10px;
+}
+
+/* ------------------------------------------------ */
+/* 5️⃣ Grouping Selector */
+h2, h3 {
+  color: green;
+}
+
+/* ------------------------------------------------ */
+/* 6️⃣ Descendant Selector */
+div p {
+  background-color: yellow;
+}
+
+/* ------------------------------------------------ */
+/* 7️⃣ Child Selector */
+div > span {
+  color: purple;
+}
+
+/* ------------------------------------------------ */
+/* 8️⃣ Adjacent Sibling Selector */
+h4 + p {
+  color: orange;
+}
+
+/* ------------------------------------------------ */
+/* 9️⃣ General Sibling Selector */
+h5 ~ p {
+  color: brown;
+}
+
+/* ------------------------------------------------ */
+/* 🔟 Attribute Selector */
+input[type="text"] {
+  border: 2px solid blue;
+}
+
+/* ------------------------------------------------ */
+/* 1️⃣1️⃣ Pseudo-class Selector */
+a:hover {
+  color: red;
+}
+
+/* ------------------------------------------------ */
+/* 1️⃣2️⃣ Pseudo-element Selector */
+p::first-letter {
+  font-size: 30px;
+  color: black;
+}
+
+/* ------------------------------------------------ */
+/* 1️⃣3️⃣ Class + Element Combination */
+p.note {
+  background-color: lightpink;
+}
+
+/* ------------------------------------------------ */
+/* 1️⃣4️⃣ ID + Element Combination */
+div#specialBox {
+  border: 3px solid red;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1 id="mainTitle">CSS Selectors Demo</h1>
+
+<h2>Grouping Selector Example</h2>
+<h3>Another Heading</h3>
+
+<p>Normal paragraph (Element selector)</p>
+
+<p class="note">Paragraph with class selector</p>
+
+<div class="box">
+  <p>Paragraph inside div (Descendant)</p>
+  <span>Child span</span>
+</div>
+
+<div id="specialBox">
+  Special Div Box
+</div>
+
+<h4>Adjacent Example</h4>
+<p>This becomes orange</p>
+
+<h5>General Sibling Example</h5>
+<p>This becomes brown</p>
+<p>This also becomes brown</p>
+
+<input type="text" placeholder="Text input">
+
+<br><br>
+
+<a href="#">Hover me</a>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Units</title>
+    <style>
+        html{font-size:16px;}
+        body{margin:0;  font-family:Arial;}
+
+        .vh-box{height:50vh; background-color: lightgreen;
+                 text-align: center;
+                 padding-top:20px;}
+
+         .vw-box{width:50vw; background-color: lightcoral;
+                  margin:20px auto;
+                padding:20px;}  
+                
+         .parent-box{width:60%;  background-color: lightblue;
+                      margin:20px auto; padding:20px;}
+                      
+         .rem-text{font-size: 2rem;}   
+         
+         .em-text{font-size:2em;}
+    </style>
+</head>
+<body>
+    <div class="vh-box"> this box uses height</div>
+
+    <div class="vw-box">this box uses width</div>
+
+    <div class="parent-box"> this box uses 60% width</div>
+
+    <div style="text-align: center;">
+        <p class="rem-text">this is 2rem</p>
+        <p class="em-text"> this is 2em</p>
+    </div>
+</body>
+</html>

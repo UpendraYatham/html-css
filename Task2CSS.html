@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Layout</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ---------------- NAVBAR ---------------- */
+
+nav{
+  background:#222;
+  color:white;
+  padding:1rem 2rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.logo{
+  font-size:1.5rem;
+}
+
+.menu{
+  display:flex;
+  gap:1.5rem;
+}
+
+.menu a{
+  color:white;
+  text-decoration:none;
+}
+
+.menu a:hover{
+  color:orange;
+}
+
+/* Hamburger */
+.hamburger{
+  display:none;
+  font-size:1.8rem;
+  cursor:pointer;
+}
+
+/* ---------------- HERO ---------------- */
+
+.hero{
+  height:50vh;
+  background:linear-gradient(to right, #4facfe, #00f2fe);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  color:white;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:3rem;
+}
+
+/* ---------------- GRID CARDS ---------------- */
+
+.cards{
+  padding:3rem;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:2rem;
+}
+
+.card{
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:1rem;
+  text-align:center;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer{
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:1rem;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media (max-width:768px){
+
+  .menu{
+    display:none;
+    flex-direction:column;
+    background:#333;
+    position:absolute;
+    top:60px;
+    right:0;
+    width:200px;
+    padding:1rem;
+  }
+
+  .menu.active{
+    display:flex;
+  }
+
+  .hamburger{
+    display:block;
+  }
+
+  .cards{
+    grid-template-columns:1fr;
+    padding:1rem;
+  }
+
+  .hero h1{
+    font-size:2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">MySite</div>
+  <div class="menu" id="menu">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </div>
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Modern Responsive Website</h1>
+  <p>Flexbox + Grid + Animations</p>
+</section>
+
+<!-- CARDS -->
+<section class="cards">
+
+  <div class="card">
+    <img src="https://picsum.photos/400/300?1">
+    <div class="card-content">
+      <h3>Card One</h3>
+      <p>Beautiful responsive card.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://picsum.photos/400/300?2">
+    <div class="card-content">
+      <h3>Card Two</h3>
+      <p>Hover animation effect.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://picsum.photos/400/300?3">
+    <div class="card-content">
+      <h3>Card Three</h3>
+      <p>Grid layout example.</p>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 MySite
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

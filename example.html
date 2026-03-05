@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.card {
+  width: 250px;
+  height: 120px;          /* wrapped size */
+  background: antiquewhite;
+  overflow: hidden;      /* hide extra content */
+  transition: 0.4s;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px gray;
+  cursor: pointer;
+}
+
+/* Unwrap on hover */
+.card:hover {
+  height: 400px;
+}
+
+/* Image */
+.card img {
+  width: 100%;
+  height:auto;
+}
+
+/* Content */
+.container {
+  padding: 10px;
+  text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <img src="avator.jpg">
+
+  <div class="container">
+    <h3>Upendra Yatham</h3>
+    <p>Java Full Stack Developer</p>
+    <p>LETITBEXAI</p>
+    
+  </div>
+</div>
+
+</body>
+</html>

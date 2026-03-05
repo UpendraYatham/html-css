@@ -1,0 +1,62 @@
+<!Doctype html>
+<html>
+<head>
+ <style>
+   
+ </style>   
+    
+<title> Title </title>
+</head>
+<body>
+ <h2> HTML Form</h2>
+ <form action="register.php" method="POST">
+
+Username:
+<input type="text" name="uname"
+placeholder="Enter username"
+required>
+
+<br><br>
+mobile:
+<input type="tel"
+       id="mobile"
+       maxlength="10"
+       placeholder="10 digit mobile"
+       oninput="checkMobile()"
+       required>
+
+<p id="msg" style="color:red;"></p>
+
+<br>
+
+Country:
+<input type="text" value="India">
+
+<br><br>
+
+Password:
+<input type="password"
+autocomplete="off"
+required>
+
+<br><br>
+
+<input type="submit">
+
+</form>
+
+
+ <script>
+function checkMobile(){
+    if(mobile.value.length < 10){
+        msg.innerHTML = "Invalid number";
+    } else {
+        msg.innerHTML = "";
+    }
+}
+</script>
+ 
+</body>
+
+
+</html>

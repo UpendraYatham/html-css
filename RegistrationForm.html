@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+    <head>
+        
+        <title>Registration form</title>
+        <style>
+            
+
+            .Reg{width:400px;margin:50px auto;text-align: left; border:3px solid black;padding:20px;background-color: #f0f0ff;
+                 border-radius:8px;}
+        
+        </style>
+
+    </head>
+    <body>
+        <div class="Reg">
+        <h2 style="text-align: center;"> Registration Form</h2><hr>
+       
+        <form action="register.php" method="post">
+            <label>RollNo</label>
+            <input type="text" placeholder="enter rollnumber" required><br><br>
+
+
+            <label>Student name: </label>
+            <input type="text" name="username" placeholder="enter your name" required><br><br>
+
+            <label>Fathers name:</label>
+            <input type="text" placeholder="fathers name"><br><br>
+
+            <label>Date of birth:</label>
+            <input type="date" required> <br><br>
+
+            <label>Mobile:</label>
+            <input type="text" id="mobile" pattern="[0-9]{10}" maxlength="10" placeholder="enter mobile number" required><br><br>
+
+            <label>E-mail: </label>
+            <input type="email" autocomplete="on" placeholder="enter email" oninput="this.value=this.value.toLowerCase()" required><br><br>
+
+
+            <label>Password:</label>
+            <input type="password"  autocomplete="off"><br><br>
+
+            
+            <label>Gender:</label>
+            <input type="radio" name="Gender">Male
+            <input type="radio" name="Gender">Female<br><br>
+
+            <label>Department:</label>
+            <input type="checkbox">CSE
+            <input type="checkbox">ECE
+            <input type="checkbox">Civil
+            <input type="checkbox">Mech<br><br>
+
+            <label>Course:</label>
+            <select>
+                <option>----select the course----</option>
+                <option>Java full stack developer</option>
+                <option>Python full stack developer</option>
+                <option>Front end developer</option>
+                <option>Back end developer</option>
+            </select><br><br>
+
+            <label>Resume: </label>
+            <input type="file" required><br><br>
+
+
+            City:
+            <select>
+                <option>-----select the city-----</option>
+                <option>Hyd</option>
+                <option>Chennai</option>
+                <option>Bengaluru</option>
+                <option>Delhi</option>
+            </select><br><br>
+
+            <label>Address</label>
+            <input type="address" required><br><br>
+
+             <div style="text-align:center; margin-top:50px;">
+                 <button type="submit">Submit</button>
+             </div>
+
+
+        </form>
+
+      </div>
+    </body>
+</html>

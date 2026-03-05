@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>All Grid Properties Example</title>
+
+<style>
+
+/* Common item style */
+.item{
+  background:#a5d6a7;
+  padding:20px;
+  border:1px solid black;
+  text-align:center;
+  font-weight:bold;
+}
+
+/* GRID CONTAINER */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  grid-template-rows:auto auto;
+  gap:10px;
+  height:300px;
+  border:2px solid black;
+  margin-bottom:30px;
+}
+
+/* TYPES */
+.center{
+  justify-items:center;
+  align-items:center;
+}
+
+.space{
+  justify-content:space-between;
+  align-content:space-between;
+}
+
+.span{
+  grid-column:1 / 3;
+}
+
+.area{
+  grid-area:1 / 2 / 3 / 4;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>1) Basic Grid (3 Columns)</h2>
+<div class="grid">
+  <div class="item">1</div>
+  <div class="item">2</div>
+  <div class="item">3</div>
+  <div class="item">4</div>
+  <div class="item">5</div>
+  <div class="item">6</div>
+</div>
+
+<h2>2) Align Items Center</h2>
+<div class="grid center">
+  <div class="item">A</div>
+  <div class="item">B</div>
+  <div class="item">C</div>
+</div>
+
+<h2>3) Content Spacing</h2>
+<div class="grid space">
+  <div class="item">X</div>
+  <div class="item">Y</div>
+  <div class="item">Z</div>
+</div>
+
+<h2>4) Column Span</h2>
+<div class="grid">
+  <div class="item span">Wide</div>
+  <div class="item">2</div>
+  <div class="item">3</div>
+</div>
+
+<h2>5) Grid Area</h2>
+<div class="grid">
+  <div class="item">1</div>
+  <div class="item area">Big Area</div>
+  <div class="item">3</div>
+</div>
+
+</body>
+</html>

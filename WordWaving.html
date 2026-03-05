@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 50px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
+
+.wave span {
+  display: inline-block;
+}
+
+/* Animate only once */
+.wave:hover span {
+  animation: wave 0.8s ease forwards;
+}
+
+.wave:hover span:nth-child(1) { animation-delay: 0s; }
+.wave:hover span:nth-child(2) { animation-delay: 0.1s; }
+.wave:hover span:nth-child(3) { animation-delay: 0.2s; }
+.wave:hover span:nth-child(4) { animation-delay: 0.3s; }
+.wave:hover span:nth-child(5) { animation-delay: 0.4s; }
+
+@keyframes wave {
+  0% {
+    transform: translateY(0);
+    color: black;
+  }
+  50% {
+    transform: translateY(-20px);
+    color: #ff4d4d;
+  }
+  100% {
+    transform: translateY(0);
+    color: #0077ff;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="wave">
+  <span>H</span>
+  <span>E</span>
+  <span>L</span>
+  <span>L</span>
+  <span>O</span>
+  
+  
+
+</div>
+
+</body>
+</html>

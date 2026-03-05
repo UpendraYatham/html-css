@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>All Display Types Example</title>
+
+<style>
+
+/* Common style */
+.box{
+  border:2px solid black;
+  padding:10px;
+  margin:5px;
+  background:#e3f2fd;
+}
+
+/* display types */
+.inline{
+  display:inline;
+}
+
+.block{
+  display:block;
+}
+
+.inline-block{
+  display:inline-block;
+  width:120px;
+  height:50px;
+}
+
+.none{
+  display:none;
+}
+
+.flex{
+  display:flex;
+  gap:10px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>1) Inline</h2>
+<span class="box inline">A</span>
+<span class="box inline">B</span>
+<span class="box inline">C</span>
+
+<hr>
+
+<h2>2) Block</h2>
+<div class="box block">Block 1</div>
+<div class="box block">Block 2</div>
+
+<hr>
+
+<h2>3) Inline-Block</h2>
+<div class="box inline-block">Box 1</div>
+<div class="box inline-block">Box 2</div>
+<div class="box inline-block">Box 3</div>
+
+<hr>
+
+<h2>4) None (Hidden)</h2>
+<div class="box none">You can't see me</div>
+<div class="box">Visible Box</div>
+
+<hr>
+
+<h2>5) Flex</h2>
+<div class="flex">
+  <div class="box">Item 1</div>
+  <div class="box">Item 2</div>
+  <div class="box">Item 3</div>
+</div>
+
+<hr>
+
+<h2>6) Grid</h2>
+<div class="grid">
+  <div class="box">1</div>
+  <div class="box">2</div>
+  <div class="box">3</div>
+  <div class="box">4</div>
+  <div class="box">5</div>
+  <div class="box">6</div>
+</div>
+
+</body>
+</html>

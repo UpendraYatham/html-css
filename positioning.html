@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body{
+  height: 2000px; /* for scroll */
+  margin: 0;
+}
+
+/* STATIC (default) */
+.static-box{
+  background: lightblue;
+  padding: 10px;
+  border: 2px solid blue;
+}
+
+/* RELATIVE */
+.relative-box{
+  position: relative;
+  top: 20px;
+  left: 20px;
+  background: lightgreen;
+  padding: 10px;
+  border: 2px solid green;
+}
+
+/* PARENT for absolute */
+.parent{
+  position: relative;
+  height: 150px;
+  border: 2px solid black;
+  margin-top: 30px;
+}
+
+/* ABSOLUTE */
+.absolute-box{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: pink;
+  padding: 10px;
+  border: 2px solid red;
+}
+
+/* FIXED */
+.fixed-box{
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background: orange;
+  padding: 10px;
+  border: 2px solid brown;
+}
+
+/* STICKY */
+.sticky-box{
+  position: sticky;
+  top: 0;
+  background: yellow;
+  padding: 10px;
+  border: 2px solid goldenrod;
+}
+
+</style>
+</head>
+<body>
+
+<div class="sticky-box">STICKY (Scroll down)</div>
+
+<div class="static-box">STATIC (Default position)</div>
+
+<div class="relative-box">RELATIVE (Moved 20px down & right)</div>
+
+<div class="parent">
+  Parent Box
+  <div class="absolute-box">ABSOLUTE (Inside parent)</div>
+</div>
+
+<div class="fixed-box">FIXED (Always bottom right)</div>
+
+</body>
+</html>

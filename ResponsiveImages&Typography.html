@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+/* ===== MOBILE FIRST DESIGN ===== */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 14px;   /* Base mobile text */
+}
+
+/* Navbar */
+nav {
+    
+  display: flex;
+  flex-direction: column;   /* Mobile = vertical */
+  background: black;
+}
+
+nav a {
+    margin:0;
+    padding:0;
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+  text-align: center;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 6vw;   /* Responsive Typography */
+}
+
+.hero img {
+  max-width:500px;  /* Responsive Image */
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Cards Section */
+.container {
+  display: flex;
+  flex-direction: column;   /* Mobile = stacked */
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: lightgray;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+/* ===== TABLET & DESKTOP ===== */
+
+@media (min-width: 768px) {
+
+  body {
+    font-size: 18px;   /* Bigger text */
+  }
+
+  nav {
+    flex-direction: row;   /* Horizontal navbar */
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 40px;   /* Fixed large size */
+  }
+
+  .container {
+    flex-direction: row;   /* Cards side by side */
+  }
+
+  .card {
+    flex: 1;   /* Equal width cards */
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Services</a>
+  <a href="#">Contact</a>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+  <h1>Responsive Website</h1>
+  <img src="beautiful-scenery-summit-mount-everest-covered-with-snow-white-clouds.jpg" alt="sample image">
+  <p>This website adjusts automatically to screen size.</p>
+</div>
+
+<!-- Cards -->
+<div class="container">
+  <div class="card">Card 1</div>
+  <div class="card">Card 2</div>
+  <div class="card">Card 3</div>
+</div>
+
+</body>
+</html>

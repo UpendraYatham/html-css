@@ -1,0 +1,86 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Table</title>
+        <style>
+       table {
+                border-collapse: collapse;
+                 width: 50%;
+                 
+                 margin:50px auto;
+             }
+
+       th, td {
+                  border: 1px solid red;
+                   padding: 10px;
+                    text-align: center;
+              }
+
+         th {
+               background-color: lightgray;
+            }
+        </style>
+    </head>
+    <body>
+        <table border="2">
+            <tr>
+                <th rowspan="2">Name</th>
+                <th rowspan="2">Class</th>
+                <th rowspan="2">RollNo</th>
+                <th colspan="6">marks</th>
+                <th rowspan="2">Total</th>
+            </tr>
+            <tr>
+                <th>Telugu</th>
+                <th>Hindi</th>
+                <th>English</th>
+                <th>maths</th>
+                <th>science</th>
+                <th>social</th>
+            </tr>
+
+            <tr>
+                <td>Upendra</td>
+                <td>12</td>
+                <td>40</td>
+                <td id="a1">80</td>
+                <td id="b1">70</td>
+                <td id="c1">90</td>
+                <td id="d1">60</td>
+                <td id="e1">80</td>
+                <td id="f1">60</td>
+                <td id="t1"></td>
+
+            </tr>
+            <tr>
+                <td>Sai</td>
+                <td>13</td>
+                <td>41</td>
+                <td id="a2">60</td>
+                <td id="b2">90</td>
+                <td id="c2">76</td>
+                <td id="d2">46</td>
+                <td id="e2">87</td>
+                <td id="f2">78</td>
+                <td id="t2"></td>                
+            </tr>
+            <tr>
+                <td>shiva</td>
+                <td>14</td>
+                <td>41</td>
+                <td id="a3">64</td>
+                <td id="b3">70</td>
+                <td id="c3">84</td>
+                <td id="d3">88</td>
+                <td id="e3">85</td>
+                <td id="f3">89</td>
+                <td id="t3"></td>
+            </tr>
+        </table>
+        <script>
+                t1.innerHTML=+a1.innerHTML+ +b1.innerHTML+ +c1.innerHTML+ +d1.innerHTML+ +e1.innerHTML+ +f1.innerHTML;
+                t2.innerHTML=+a2.innerHTML+ +b2.innerHTML+ +c2.innerHTML+ +d2.innerHTML+ +e2.innerHTML+ +f2.innerHTML;
+                t3.innerHTML=+a3.innerHTML+ +b3.innerHTML+ +c3.innerHTML+ +d3.innerHTML+ +e3.innerHTML+ +f3.innerHTML;
+       </script>
+    </body>
+</html>

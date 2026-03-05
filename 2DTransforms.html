@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.box{
+  width: 100px;height:100px;line-height:100px;
+  padding: 20px;
+  background-color: lightblue;
+  border: 2px solid blue;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.6s;
+}
+
+
+
+</style>
+</head>
+<body>
+
+<div class="box" onmouseenter="rotatebox(this)" >Click Me</div>
+
+<script>
+
+let angle=0;
+function rotatebox(el)
+{
+    angle=angle+90;
+    el.style.transform="rotate("+angle+"deg)";
+}
+
+</script>
+
+</body>
+</html>
