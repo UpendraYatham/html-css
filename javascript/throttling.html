@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body style="height:2000px">
+
+<h2 id="output"></h2>
+
+<script>
+
+let lastTime = 0;
+
+window.addEventListener("scroll", function(){
+
+let now = Date.now();
+
+if(now - lastTime > 1000){
+
+   document.getElementById("output").innerText =
+   "Difference: " + (now - lastTime) + " ms";
+
+   lastTime = now;
+}
+
+});
+
+</script>
+
+</body>
+</html>

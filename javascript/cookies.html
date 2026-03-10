@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="setCookie()">Set Cookie</button>
+<button onclick="getCookie()">Get Cookie</button>
+
+<script>
+
+function setCookie(){
+   document.cookie = "username=Upendra; expires=Fri, 31 Dec 2026 12:00:00 UTC; path=/";
+   alert("Cookie saved!");
+}
+
+function getCookie(){
+   alert(document.cookie);
+}
+
+</script>
+
+</body>
+</html>
